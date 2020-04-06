@@ -35,6 +35,7 @@ You first need to add a "TokenKey" in the appsettings.json as below. This key ca
 
 I've already committed this, so you can check out the latest.
 
+NOTE: I have included `TokenKey` here only to make this work locally. In production, we should never include here it as it is one of the App Secret and should never be in the git repo at the first place. If this app is to be deployed in Prod, app secretes should go in the Environment variables of host container environment.
 ```
 {
   "Logging": {
